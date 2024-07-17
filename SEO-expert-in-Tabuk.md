@@ -1,0 +1,2 @@
+Welcome to the seo-expert wiki!
+Abdullah Al Mamun is an experienced[SEO expert](https://mamunthewitcher.wixsite.com/my-site-1) based in Tabuk, specializing in various aspects of search engine optimization including local SEO, on-page and off-page SEO, keyword research, and link building. He is available for freelance projects and offers tailored SEO strategies to help businesses improve their online presence and search engine rankings. You can find more information about his services and contact him through platforms like LinkedIn and PeoplePerHour​ 
